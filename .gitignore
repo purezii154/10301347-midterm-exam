@@ -1,0 +1,7 @@
+node_modules/
+backend/logs/
+.env
+frontend/.env
+dist/
+frontend/dist/
+.quasar/
